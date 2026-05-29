@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+.env.local
+
+# Expo
+.expo/
+
+# Build output
+dist/
+.next/
+cdk.out/
+
+# Source maps
+*.js.map
+
+# Test coverage
+coverage/
+
+# Conflict files
+*.conflicted
+
+# macOS
+.DS_Store
